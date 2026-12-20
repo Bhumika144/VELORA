@@ -1,0 +1,1076 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+
+/* =====================================
+   VÉLORA LANDING PAGE
+===================================== */
+
+.landing-page {
+  --plum: #603b59;
+  --plum-dark: #38263a;
+  --plum-light: #80627a;
+  --cream: #faf8f4;
+  --ivory: #f3eee8;
+  --beige: #e8ded5;
+  --ink: #29232a;
+  --muted: #817780;
+  --border: #e9e2e6;
+  --white: #ffffff;
+
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.landing-page *,
+.landing-page *::before,
+.landing-page *::after {
+  box-sizing: border-box;
+}
+
+.landing-page button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.landing-page img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.landing-page button:focus-visible {
+  outline: 2px solid var(--plum);
+  outline-offset: 4px;
+}
+
+/* =====================================
+   ANNOUNCEMENT BAR
+===================================== */
+
+.landing-page .announcement-bar {
+  width: 100%;
+  padding: 11px 15px;
+  background: var(--plum-dark);
+  color: #f7f0f5;
+  text-align: center;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2.2px;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.landing-page .landing-header {
+  height: 88px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 20;
+  background: rgba(250, 248, 244, 0.97);
+  border-bottom: 1px solid var(--border);
+}
+
+.landing-page .main-navigation {
+  display: flex;
+  align-items: center;
+  gap: 29px;
+  flex: 1;
+}
+
+.landing-page .main-navigation button {
+  border: 1px solid transparent;
+  background: transparent;
+  color: #574d57;
+  padding: 11px 13px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.1px;
+  transition: 0.3s ease;
+}
+
+.landing-page .main-navigation button:hover {
+  color: var(--plum);
+  background: #f0e9ef;
+  border-color: #e7dce6;
+}
+
+.landing-page .brand-logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border: none;
+  background: transparent;
+  color: var(--plum-dark);
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  white-space: nowrap;
+}
+
+.landing-page .brand-logo span,
+.landing-page .footer-logo span {
+  color: #a67d9d;
+}
+
+.landing-page .header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.landing-page .account-button {
+  min-height: 43px;
+  padding: 0 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--plum);
+  border: 1px solid var(--plum);
+  color: var(--white);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  transition: 0.3s ease;
+}
+
+.landing-page .account-button:hover {
+  background: var(--plum-dark);
+  border-color: var(--plum-dark);
+  transform: translateY(-2px);
+}
+
+.landing-page .mobile-menu-button {
+  display: none;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--plum-dark);
+}
+
+.landing-page .mobile-menu {
+  display: none;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.landing-page .hero-section {
+  min-height: 610px;
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  background: var(--ivory);
+}
+
+.landing-page .hero-content {
+  padding: 100px 7% 75px 14%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.landing-page .section-eyebrow {
+  margin: 0 0 23px;
+  color: var(--plum);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.8px;
+  line-height: 1.6;
+}
+
+.landing-page .hero-content h1 {
+  margin: 0;
+  color: var(--plum-dark);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(58px, 6.2vw, 91px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -3px;
+}
+
+.landing-page .hero-content h1 em,
+.landing-page .story-content h2 em {
+  color: var(--plum-light);
+  font-weight: 400;
+}
+
+.landing-page .hero-description {
+  max-width: 390px;
+  margin: 26px 0 32px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.landing-page .hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  align-items: center;
+}
+
+.landing-page .primary-button {
+  min-height: 51px;
+  padding: 0 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background: var(--plum);
+  border: 1px solid var(--plum);
+  color: var(--white);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  transition: 0.3s ease;
+}
+
+.landing-page .primary-button:hover {
+  background: var(--plum-dark);
+  border-color: var(--plum-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(56, 38, 58, 0.14);
+}
+
+.landing-page .secondary-button {
+  min-height: 51px;
+  padding: 0 20px;
+  background: transparent;
+  border: 1px solid #cfc2cb;
+  color: var(--plum-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.landing-page .secondary-button:hover {
+  background: var(--white);
+  border-color: var(--plum);
+  color: var(--plum);
+}
+
+.landing-page .hero-note {
+  margin-top: 66px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.landing-page .hero-note-line {
+  width: 38px;
+  height: 1px;
+  background: var(--plum-light);
+}
+
+.landing-page .hero-image-wrapper {
+  min-height: 610px;
+  position: relative;
+  overflow: hidden;
+  background: #ded3d7;
+}
+
+.landing-page .hero-image {
+  width: 100%;
+  height: 100%;
+  min-height: 610px;
+  object-position: center 35%;
+  transition: transform 1s ease;
+}
+
+.landing-page .hero-image-wrapper:hover .hero-image {
+  transform: scale(1.025);
+}
+
+.landing-page .hero-image-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(transparent, rgba(35, 25, 31, 0.55));
+  color: var(--white);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* =====================================
+   BRAND VALUES
+===================================== */
+
+.landing-page .brand-values {
+  min-height: 105px;
+  padding: 25px 9%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.landing-page .brand-values > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.landing-page .brand-values > div:not(:last-child) {
+  border-right: 1px solid var(--border);
+}
+
+.landing-page .brand-values span {
+  color: #ad91a8;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+}
+
+.landing-page .brand-values p {
+  margin: 0;
+  color: #5f555e;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* =====================================
+   COLLECTIONS
+===================================== */
+
+.landing-page .collections-section {
+  padding: 105px 8% 110px;
+  scroll-margin-top: 25px;
+}
+
+.landing-page .section-heading {
+  margin-bottom: 43px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.landing-page .section-heading .section-eyebrow {
+  margin-bottom: 13px;
+}
+
+.landing-page .section-heading h2 {
+  margin: 0;
+  color: var(--plum-dark);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4vw, 49px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.landing-page .section-heading h2 span {
+  color: #a67d9d;
+}
+
+.landing-page .section-heading-description {
+  max-width: 310px;
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.landing-page .collections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.landing-page .collection-card {
+  min-width: 0;
+  padding: 0;
+  text-align: left;
+  border: none;
+  background: transparent;
+  color: inherit;
+}
+
+.landing-page .collection-image-wrapper {
+  height: 390px;
+  position: relative;
+  overflow: hidden;
+  background: var(--beige);
+}
+
+.landing-page .collection-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.7s ease;
+}
+
+.landing-page .collection-card:hover .collection-image-wrapper img {
+  transform: scale(1.055);
+}
+
+.landing-page .collection-number {
+  position: absolute;
+  top: 17px;
+  left: 17px;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(250, 248, 244, 0.92);
+  color: var(--plum-dark);
+  font-family: 'Playfair Display', serif;
+  font-size: 14px;
+}
+
+.landing-page .collection-arrow {
+  position: absolute;
+  right: 17px;
+  bottom: 17px;
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  color: var(--plum);
+  transition: 0.3s ease;
+}
+
+.landing-page .collection-card:hover .collection-arrow {
+  background: var(--plum);
+  color: var(--white);
+}
+
+.landing-page .collection-info {
+  padding: 19px 3px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.landing-page .collection-info h3 {
+  margin: 0 0 7px;
+  color: var(--plum-dark);
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.landing-page .collection-info p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.landing-page .collection-info > svg {
+  color: var(--plum-light);
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.landing-page .collection-card:hover .collection-info > svg {
+  transform: translateX(5px);
+}
+
+/* =====================================
+   NEW ARRIVALS
+===================================== */
+
+.landing-page .new-arrivals-section {
+  padding: 100px 8% 115px;
+  background: #f0eae7;
+  scroll-margin-top: 25px;
+}
+
+.landing-page .view-all-button {
+  min-height: 43px;
+  padding: 0 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: transparent;
+  border: 1px solid #cdbec9;
+  color: var(--plum-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  transition: 0.3s ease;
+}
+
+.landing-page .view-all-button:hover {
+  background: var(--plum);
+  border-color: var(--plum);
+  color: var(--white);
+}
+
+.landing-page .products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.landing-page .product-card {
+  min-width: 0;
+  padding: 0;
+  text-align: left;
+  border: none;
+  background: transparent;
+  color: inherit;
+}
+
+.landing-page .product-image-wrapper {
+  height: 330px;
+  position: relative;
+  overflow: hidden;
+  background: #e1d8d4;
+}
+
+.landing-page .product-image-wrapper img {
+  height: 100%;
+  transition: transform 0.7s ease;
+}
+
+.landing-page .product-card:hover .product-image-wrapper img {
+  transform: scale(1.06);
+}
+
+.landing-page .product-tag {
+  position: absolute;
+  left: 13px;
+  bottom: 13px;
+  padding: 9px 13px;
+  background: rgba(250, 248, 244, 0.94);
+  color: var(--plum-dark);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.landing-page .product-info {
+  padding: 17px 2px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.landing-page .product-category {
+  margin: 0 0 8px;
+  color: var(--plum-light);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.landing-page .product-info h3 {
+  margin: 0;
+  color: var(--plum-dark);
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.landing-page .product-price {
+  flex-shrink: 0;
+  color: #5d4c5b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =====================================
+   OUR STORY
+===================================== */
+
+.landing-page .story-section {
+  padding: 110px 11%;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 100px;
+  scroll-margin-top: 25px;
+}
+
+.landing-page .story-image-wrapper {
+  height: 520px;
+  position: relative;
+  background: var(--beige);
+}
+
+.landing-page .story-image-wrapper::after {
+  content: '';
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  right: -18px;
+  bottom: -18px;
+  border: 1px solid #cbb7c7;
+  z-index: 0;
+}
+
+.landing-page .story-image-wrapper img {
+  height: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.landing-page .story-content {
+  padding: 25px 0;
+}
+
+.landing-page .story-content h2 {
+  margin: 0 0 25px;
+  color: var(--plum-dark);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 4.5vw, 58px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.landing-page .story-content > p:not(.section-eyebrow) {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 2.1;
+}
+
+.landing-page .story-content .primary-button {
+  margin-top: 19px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.landing-page .landing-footer {
+  padding: 70px 9% 0;
+  background: var(--plum-dark);
+  color: var(--white);
+}
+
+.landing-page .footer-main {
+  padding-bottom: 65px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 60px;
+}
+
+.landing-page .footer-logo {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--white);
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 500;
+  letter-spacing: 5px;
+}
+
+.landing-page .footer-brand > p {
+  margin-top: 19px;
+  color: #c5b7c5;
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.landing-page .footer-heading {
+  margin: 7px 0 22px;
+  color: #d2b7ce;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.landing-page .footer-navigation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.landing-page .footer-navigation button {
+  padding: 3px 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: none;
+  background: transparent;
+  color: #e2d9e2;
+  font-size: 11px;
+  transition: 0.3s ease;
+}
+
+.landing-page .footer-navigation button:hover {
+  color: #d9a9ce;
+  transform: translateX(4px);
+}
+
+.landing-page .instagram-symbol {
+  width: 18px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.landing-page .footer-bottom {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.landing-page .footer-bottom p {
+  margin: 0;
+  color: #b9aab9;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1050px) {
+  .landing-page .landing-header {
+    padding: 0 4%;
+  }
+
+  .landing-page .main-navigation {
+    gap: 8px;
+  }
+
+  .landing-page .main-navigation button {
+    padding: 10px 8px;
+    font-size: 9px;
+  }
+
+  .landing-page .hero-content {
+    padding-left: 9%;
+    padding-right: 5%;
+  }
+
+  .landing-page .collections-section,
+  .landing-page .new-arrivals-section {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .landing-page .collection-image-wrapper {
+    height: 320px;
+  }
+
+  .landing-page .product-image-wrapper {
+    height: 270px;
+  }
+
+  .landing-page .story-section {
+    padding-left: 8%;
+    padding-right: 8%;
+    gap: 65px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 760px) {
+  .landing-page .announcement-bar {
+    padding: 10px 12px;
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+
+  .landing-page .landing-header {
+    height: 72px;
+    padding: 0 20px;
+  }
+
+  .landing-page .main-navigation {
+    display: none;
+  }
+
+  .landing-page .brand-logo {
+    position: static;
+    transform: none;
+    font-size: 27px;
+    letter-spacing: 3px;
+  }
+
+  .landing-page .header-actions {
+    flex: 0;
+    gap: 10px;
+  }
+
+  .landing-page .account-button {
+    min-height: 38px;
+    padding: 0 11px;
+    gap: 6px;
+    font-size: 8px;
+  }
+
+  .landing-page .account-button svg {
+    width: 14px;
+  }
+
+  .landing-page .mobile-menu-button {
+    display: flex;
+  }
+
+  .landing-page .mobile-menu {
+    position: absolute;
+    top: 71px;
+    left: 0;
+    right: 0;
+    padding: 15px 22px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 12px 25px rgba(40, 25, 40, 0.08);
+  }
+
+  .landing-page .mobile-menu button {
+    width: 100%;
+    padding: 14px 12px;
+    text-align: left;
+    border: 1px solid var(--border);
+    background: var(--white);
+    color: var(--plum-dark);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+
+  .landing-page .mobile-menu button:hover {
+    background: var(--ivory);
+    border-color: #cbb7c7;
+  }
+
+  .landing-page .hero-section {
+    grid-template-columns: 1fr;
+  }
+
+  .landing-page .hero-content {
+    padding: 75px 8% 55px;
+  }
+
+  .landing-page .hero-content h1 {
+    font-size: clamp(55px, 12vw, 78px);
+  }
+
+  .landing-page .hero-description {
+    max-width: 420px;
+    font-size: 12px;
+  }
+
+  .landing-page .hero-note {
+    margin-top: 40px;
+  }
+
+  .landing-page .hero-image-wrapper {
+    min-height: 460px;
+    height: 460px;
+  }
+
+  .landing-page .hero-image {
+    min-height: 460px;
+  }
+
+  .landing-page .brand-values {
+    min-height: auto;
+    padding: 25px 5%;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .landing-page .brand-values > div {
+    justify-content: flex-start;
+    border-right: none !important;
+  }
+
+  .landing-page .collections-section,
+  .landing-page .new-arrivals-section {
+    padding: 75px 6%;
+  }
+
+  .landing-page .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .landing-page .section-heading h2 {
+    font-size: 36px;
+  }
+
+  .landing-page .section-heading-description {
+    max-width: 450px;
+  }
+
+  .landing-page .collections-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .landing-page .collection-image-wrapper {
+    height: 430px;
+  }
+
+  .landing-page .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 13px;
+  }
+
+  .landing-page .product-image-wrapper {
+    height: 260px;
+  }
+
+  .landing-page .product-info {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .landing-page .product-info h3 {
+    font-size: 16px;
+  }
+
+  .landing-page .story-section {
+    padding: 75px 8%;
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .landing-page .story-image-wrapper {
+    height: 430px;
+    margin-right: 15px;
+  }
+
+  .landing-page .story-content h2 {
+    font-size: 43px;
+  }
+
+  .landing-page .landing-footer {
+    padding: 55px 8% 0;
+  }
+
+  .landing-page .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 42px 25px;
+  }
+
+  .landing-page .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .landing-page .footer-bottom {
+    min-height: 75px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 420px) {
+  .landing-page .landing-header {
+    padding: 0 13px;
+  }
+
+  .landing-page .brand-logo {
+    font-size: 23px;
+    letter-spacing: 2px;
+  }
+
+  .landing-page .account-button {
+    padding: 0 8px;
+    font-size: 7px;
+  }
+
+  .landing-page .mobile-menu-button {
+    width: 36px;
+    height: 38px;
+  }
+
+  .landing-page .hero-content {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .landing-page .hero-content h1 {
+    font-size: 54px;
+  }
+
+  .landing-page .hero-buttons {
+    align-items: stretch;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .landing-page .hero-buttons button {
+    width: 100%;
+  }
+
+  .landing-page .collection-image-wrapper {
+    height: 360px;
+  }
+
+  .landing-page .product-image-wrapper {
+    height: 210px;
+  }
+
+  .landing-page .product-info h3 {
+    font-size: 14px;
+  }
+
+  .landing-page .story-image-wrapper {
+    height: 350px;
+  }
+
+  .landing-page .footer-main {
+    grid-template-columns: 1fr;
+  }
+
+  .landing-page .footer-brand {
+    grid-column: auto;
+  }
+}

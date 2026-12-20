@@ -4,7 +4,8 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { AuthProvider } from "./context/AuthContext";
 import { CartProvider } from "./context/CartContext";
 
-import Landing from "./pages/Landing";
+// import Landing from "./pages/Landing";
+import Home from "./pages/Home";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
 import Dashboard from "./pages/Dashboard";
@@ -24,7 +25,8 @@ function App() {
           <Routes>
 
             {/* Landing Page */}
-            <Route path="/" element={<Landing />} />
+            {/* <Route path="/" element={<Landing />} /> */}
+            <Route path="/" element={<Home />} />
 
             {/* Authentication */}
             <Route path="/login" element={<Login />} />
